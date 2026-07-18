@@ -7,6 +7,10 @@
 > governed, AI-native GTM system compose, and the invariant each one is responsible for.
 > Anyone can automate a GTM task. This is the production layer *around* those tasks.
 
+**The general pattern:** production architecture for **deterministic systems built around probabilistic models**. Go-to-market is the proving ground — a demanding, real-money domain — but every control plane below is a general answer to the same question: *what deterministic layer does a probabilistic model need around it to run in production?*
+
+> **The human half:** this repo is the systems contract. How you set up and lead a *team* that runs these systems is its counterpart — the [gtm-engineering-operating-model](https://github.com/kkrlstrm/gtm-engineering-operating-model). Architecture and operating model are the two faces of the same function.
+
 ---
 
 ## The thesis
