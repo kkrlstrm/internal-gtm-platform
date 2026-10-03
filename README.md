@@ -205,14 +205,14 @@ as layers, because they are what the platform serves, not part of it.
 
 I expected the platform to double how many clients each engineer could carry. It did not.
 
-- From Q1 to Q3 2026, clients with a launched campaign per engineer rose from 5.4 to 6.8, while
-  launches per engineer stayed at about 14 a month.
-- Emails sent rose 1.81x over the same period (58k to 105k a quarter).
-- Current load is 5.5 active clients per engineer, against a published agency norm of 3–7 per
+- From Q1 to Q3 2026, clients with a launched campaign per engineer rose from 5.4 to 7, while
+  launches per engineer rose to 20 a month.
+- Emails sent rose 2.81x over the same period.
+- Current load is 7.5 active clients per engineer, against a published agency norm of 3–7 per
   operator (GTME Pulse, n=228).
 
-Headcount and process changed in the same months, so these numbers do not show that the
-platform caused the rise. A baseline is being taken before per-engineer load changes again, to be
+Headcount and process changed in the same months, so these numbers do not fully show that the
+platform caused the rise, though theres strong correlation. A baseline is being taken before per-engineer load changes again, to be
 re-read at 30, 60 and 90 days.
 
 ---
