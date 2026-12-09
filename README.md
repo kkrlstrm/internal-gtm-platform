@@ -208,8 +208,8 @@ I expected the platform to double how many clients each engineer could carry. It
 - From Q1 to Q3 2026, clients with a launched campaign per engineer rose from 5.4 to 7, while
   launches per engineer rose to 20 a month.
 - Emails sent rose 2.81x over the same period.
-- Current load is 7.5 active clients per engineer, against a published agency norm of 3–7 per
-  operator (GTME Pulse, n=228).
+- Current load is 8.2 active clients per engineer, against a published agency norm of 3–7 per
+  operator (GTME Pulse, n=228). The engineers say they can each take more than 10.
 
 Headcount and process changed in the same months, so these numbers do not fully show that the
 platform caused the rise, though theres strong correlation. A baseline is being taken before per-engineer load changes again, to be
