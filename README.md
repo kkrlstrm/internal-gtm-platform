@@ -276,5 +276,5 @@ repositories are reference implementations extracted from the running platform.
 
 ---
 
-*Maintained by [Kai Karlstrom](https://github.com/kkrlstrm). Figures are as of September 2026 and
+*Maintained by [Kai Karlstrom](https://kaikarlstrom.com). Figures are as of September 2026 and
 are updated from their sources, not by hand.*
